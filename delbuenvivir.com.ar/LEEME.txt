@@ -1,0 +1,27 @@
+DEL BUEN VIVIR — Entrega B2B (vain, magnolia, vacadeluto)
+=========================================================
+
+QUÉ HAY ACÁ
+-----------
+1) carpeta "empresas/"  -> esto va a tu sitio en Netlify.
+2) carpeta "fichas_y_tarjetas/" -> tu material aparte (NO va al sitio):
+   - Fichas (PDF): documento interno de cada lead.
+   - Tarjetas (PNG): para imprimir (2 por lead), 300 dpi.
+
+CÓMO PUBLICAR LAS LANDINGS (una sola vez entendido, después es siempre igual)
+-----------------------------------------------------------------------------
+- Tu sitio de Netlify es la carpeta que arrastrás.
+- Copiá la carpeta "empresas/" DENTRO de la carpeta de tu sitio
+  (al lado de tu index.html).
+- Arrastrá tu carpeta del sitio COMPLETA a Netlify (no solo "empresas").
+  Netlify reemplaza todo el sitio en cada deploy: si arrastrás solo
+  "empresas", se borra el resto.
+
+QUEDAN VIVAS EN:
+  https://delbuenvivir.com.ar/empresas/vain/
+  https://delbuenvivir.com.ar/empresas/magnolia/
+  https://delbuenvivir.com.ar/empresas/vacadeluto/
+
+Los QR de las tarjetas ya apuntan a esas URLs.
+IMPORTANTE: imprimí las tarjetas DESPUÉS de publicar, para que el QR
+tenga destino. (Si publicás primero, ya podés imprimir tranquilo.)
